@@ -2,7 +2,7 @@
 
 <p align="center">
 
-  <img src="https://files.catbox.moe/i497x5.jpg" width="180" alt="Kyouan"/>
+  <img src="https://cdn.zass.in/Q0SpDAtoHT.jpeg" width="180" alt="Kyouan"/>
 
 </p>
 
