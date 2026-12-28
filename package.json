@@ -14,10 +14,10 @@
     "wabail",
     "whatsapp-bot"
   ],
-  "homepage": "https://github.com/NazCodexID/NxBaileys",
+  "homepage": "https://github.com/kyouanenami/Baileys",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NazCodexID/NxBaileys.git"
+    "url": "git+https://github.com/kyouanenami/Baileys.git"
   },
   "license": "MIT",
   "author": "KyouanManenami",
@@ -150,7 +150,7 @@
     "node": ">=20.0.0"
   },
   "bugs": {
-    "url": "https://github.com/NazCodexID/NxBaileys/issues"
+    "url": "https://github.com/kyouanenami/Baileys/issues"
   },
   "contributors": [
     "WhiskeySockets (original Baileys authors)"
